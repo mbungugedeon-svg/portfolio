@@ -1,0 +1,301 @@
+/* ================================
+   VARIABLES & BASE
+================================ */
+:root{
+  --bg:#0f0f1a;
+  --card:rgba(255,255,255,0.06);
+  --text:#fff;
+  --primary:red;
+  --muted:#aaa;
+}
+
+*{
+  margin:0;
+  padding:0;
+  font-family:Poppins,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+  transition:0.3s;
+}
+
+/* ================================
+   SIDEBAR — TON CODE ORIGINAL
+================================ */
+.sidebar{
+  position:fixed;
+  left:0;
+  top:0;
+  height:100%;
+  width:220px;
+  background:var(--card);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  overflow-y: auto;
+}
+
+.sidebar h2{
+  color:var(--primary);
+  margin-bottom:20px;
+}
+
+.sidebar a{
+  display:block;
+  color:var(--text);
+  text-decoration:none;
+  margin:15px 0;
+  opacity:0.8;
+  transition:0.3s;
+}
+
+.sidebar a:hover{
+  color:var(--primary);
+  padding-left:6px;
+}
+
+/* ================================
+   MAIN — TON CODE ORIGINAL
+================================ */
+.main{
+  margin-left:240px;
+  padding:30px;
+}
+
+section{
+  margin-top:80px;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  border-left: 4px solid var(--primary);
+  padding-left: 12px;
+}
+
+/* ================================
+   HERO — TON CODE ORIGINAL
+================================ */
+.hero{
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.hero-text h1{
+  font-size:45px;
+}
+
+.typing{
+  color:var(--primary);
+  margin-top:10px;
+  font-size:18px;
+}
+
+.hero img{
+  width:250px;
+  height:250px;
+  object-fit:cover;
+  border-radius:20px;
+  border:2px solid var(--primary);
+  transition:0.3s;
+}
+
+.hero img:hover{
+  transform:scale(1.05);
+}
+
+/* ================================
+   CARD — TON CODE ORIGINAL
+================================ */
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:15px;
+  margin-top:20px;
+  transform:translateY(40px);
+  opacity:0;
+  transition:0.6s ease;
+}
+
+.card.show{
+  transform:translateY(0);
+  opacity:1;
+}
+
+/* ================================
+   GRID — TON CODE ORIGINAL
+================================ */
+.grid{
+  display:grid;
+  gap:20px;
+}
+
+/* ================================
+   BLOG — TON CODE ORIGINAL
+================================ */
+.blog-post{
+  padding:15px;
+  border-left:3px solid var(--primary);
+}
+
+/* ================================
+   NOUVEAUX STYLES — EDUCATION
+================================ */
+
+/* Ligne icône + texte côte à côte */
+.edu-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.edu-icon {
+  font-size: 28px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.edu-header h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+/* Sous-titre grisé ex: "L1 Sciences Informatiques — En cours" */
+.edu-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Numéro de référence du brevet */
+.edu-ref {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--primary);
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* ================================
+   NOUVEAUX STYLES — COMPETENCES
+================================ */
+
+/* Un bloc compétence = label + barre + niveau */
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+/* Nom de la technologie */
+.skill-label {
+  width: 200px;
+  font-size: 14px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Petit badge coloré ex: "Tkinter · FastAPI" */
+.skill-tag {
+  background: rgba(255,0,0,0.15);
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 400;
+  padding: 2px 7px;
+  border-radius: 20px;
+  margin-left: 6px;
+}
+
+/* Fond gris de la barre */
+.skill-bar {
+  flex: 1;
+  height: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Remplissage rouge animé */
+.skill-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 10px;
+  width: 0%;
+  transition: width 1.2s ease;
+}
+
+/* Texte niveau ex: "À l'aise" */
+.skill-level {
+  font-size: 12px;
+  color: var(--muted);
+  width: 130px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ================================
+   RESPONSIVE MOBILE
+   (écrans <= 768px = téléphones) 
+================================ */
+@media (max-width: 768px) {
+
+  /* Cache la sidebar sur mobile */
+  .sidebar {
+    display: none;
+  }
+
+  /* Le contenu prend toute la largeur */
+  .main {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  /* Hero en colonne (photo en dessous du texte) */
+  .hero {
+    flex-direction: column;
+    height: auto;
+    padding-top: 40px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero img {
+    width: 160px;
+    height: 160px;
+  }
+
+  /* Skill item en colonne sur petit écran */
+  .skill-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .skill-label {
+    width: 100%;
+  }
+
+  .skill-bar {
+    width: 100%;
+  }
+
+  .skill-level {
+    width: 100%;
+    text-align: left;
+  }
+
+  section h2 {
+    font-size: 22px;
+  }
+}
