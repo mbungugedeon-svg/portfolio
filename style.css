@@ -9,6 +9,7 @@
       --muted:    #7a8499;
       --font-display: 'Clash Display', sans-serif;
       --font-body:    'Inter', sans-serif;
+      --kiki:var(--bg)
     }
     *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
     html { scroll-behavior: smooth; }
