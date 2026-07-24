@@ -1,227 +1,367 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bubu Mbungu Gédéon — Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Gédéon Bubu Mbungu — Founder of BM Tech Africa & BilaLink. Software Developer & CS Student based in Kinshasa, DR Congo.">
+  <title>Gédéon Bubu Mbungu — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 
-<!-- SIDEBAR -->
-<div class="sidebar">
-  <h2>BM Tech</h2>
-  <a href="#home">Home</a>
-  <a href="#education">Formation</a>
-  <a href="#skills">Compétences</a>
-  <a href="#projects">Projets</a>
-  <a href="#business">Business</a>
-  <a href="#blog">Blog</a>
-  <a href="#contact">Contact</a>
-</div>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#home" class="nav-logo">BM<span>.</span></a>
 
-<div class="main">
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#education">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      <span data-en="Education" data-fr="Formation">Education</span>
+    </a></li>
+    <li><a href="#skills">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span data-en="Skills" data-fr="Compétences">Skills</span>
+    </a></li>
+    <li><a href="#projects">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      <span data-en="Projects" data-fr="Projets">Projects</span>
+    </a></li>
+    <li><a href="#contact">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span data-en="Contact" data-fr="Contact">Contact</span>
+    </a></li>
+  </ul>
 
-  <!-- HOME -->
-  <section id="home" class="hero">
-    <div class="hero-text">
-      <h1>Bubu Mbungu Gédéon</h1>
-      <div class="typing" id="typing"></div>
-      <p>Entrepreneur • Fondateur BMTech • Étudiant en Sciences Informatiques</p>
+  <div class="nav-right">
+    <div class="nav-socials">
+      <a href="https://github.com/mbungugedeon-svg" target="_blank" title="GitHub">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/gédéon-mbungu-1376aa3b9" target="_blank" title="LinkedIn">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="https://www.instagram.com/mbungu_gededon/" target="_blank" title="Instagram">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="var(--muted)"/></svg>
+      </a>
     </div>
-    <img src="img/ergo.png" alt="Photo de profil Gédéon">
-  </section>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnEN" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" id="btnFR" onclick="setLang('fr')">FR</button>
+    </div>
+    <button class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
 
-  <!-- ===================== -->
-  <!-- SECTION EDUCATION     -->
-  <!-- ===================== -->
-  <section id="education">
-    <h2>Formation & Diplômes</h2>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span data-en="Kinshasa, DR Congo · Open to opportunities" data-fr="Kinshasa, RDC · Ouvert aux opportunités">Kinshasa, DR Congo · Open to opportunities</span>
+    </div>
 
-    <!-- UPC -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">🎓</span>
-        <div>
-          <h3>Université Protestante du Congo (UPC)</h3>
-          <p class="edu-sub">L1 Sciences Informatiques — <em>En cours (2025–2026)</em></p>
+    <h1 class="hero-name">
+      Bubu Mbungu<br><span class="accent">Gédéon</span>
+    </h1>
+
+    <p class="hero-role">
+      <span data-en="Founder · Software Developer · CS Student" data-fr="Fondateur · Développeur · Étudiant en Informatique">Founder · Software Developer · CS Student</span>
+    </p>
+
+    <p class="hero-desc" data-en="Building digital solutions for African businesses. Founder of BM Tech Africa & BilaLink. L1 Computer Science student at UPC." data-fr="Je construis des solutions numériques pour les entreprises africaines. Fondateur de BM Tech Africa & BilaLink. Étudiant en L1 Informatique à l'UPC.">
+      Building digital solutions for African businesses. Founder of BM Tech Africa & BilaLink. L1 Computer Science student at UPC.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <span data-en="See my work" data-fr="Voir mes projets">See my work</span>
+      </a>
+      <a href="#contact" class="btn-outline">
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        <span data-en="Get in touch" data-fr="Me contacter">Get in touch</span>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">3+</span>
+        <span class="stat-label" data-en="Products built" data-fr="Produits créés">Products built</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">40+</span>
+        <span class="stat-label" data-en="Field interviews" data-fr="Entretiens terrain">Field interviews</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">Top 10</span>
+        <span class="stat-label" data-en="Startup World Cup RDC" data-fr="Startup World Cup RDC">Startup World Cup RDC</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <img src="/img/ergo.png" alt="Gédéon Bubu Mbungu" />
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section-wrap">
+  <p class="section-label reveal"><span data-en="Education" data-fr="Formation">Education</span></p>
+  <h2 class="section-title reveal"><span data-en="Academic Background" data-fr="Parcours Académique">Academic Background</span></h2>
+  <div class="edu-grid">
+
+    <div class="edu-card reveal">
+      <div class="edu-icon-box">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      </div>
+      <div class="edu-body">
+        <h3>Université Protestante du Congo (UPC)</h3>
+        <p class="edu-meta" data-en="L1 Computer Science · 2025–2026 · In progress" data-fr="L1 Sciences Informatiques · 2025–2026 · En cours">L1 Computer Science · 2025–2026 · In progress</p>
+        <p class="edu-desc" data-en="First year of Computer Science degree. Algorithms, data structures, programming fundamentals and software development." data-fr="Première année de licence. Algorithmes, structures de données, fondamentaux de la programmation et développement logiciel.">First year of Computer Science degree. Algorithms, data structures, programming fundamentals and software development.</p>
+      </div>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-icon-box">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </div>
+      <div class="edu-body">
+        <h3 data-en="Merit Certificate — Berger Electronique" data-fr="Brevet de Mérite — Berger Electronique">Merit Certificate — Berger Electronique</h3>
+        <p class="edu-meta" data-en="Software Development with Python · January 2026" data-fr="Création de logiciels avec Python · Janvier 2026">Software Development with Python · January 2026</p>
+        <p class="edu-desc" data-en="Practical training in Python software development. Demonstrated strong competencies during hands-on courses." data-fr="Formation pratique en développement de logiciels avec Python. Démonstration de grandes compétences lors de cours pratiques.">Practical training in Python software development. Demonstrated strong competencies during hands-on courses.</p>
+        <p class="edu-ref">Ref: RCCM/25-A-02775 · NAT/01-F4300-N676865</p>
+      </div>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-icon-box">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      </div>
+      <div class="edu-body">
+        <h3 data-en="Literary Baccalaureate · 78%" data-fr="Baccalauréat Littéraire · 78%">Literary Baccalaureate · 78%</h3>
+        <p class="edu-meta">2024–2025</p>
+        <p class="edu-desc" data-en="Graduated with distinction." data-fr="Obtenu avec distinction.">Graduated with distinction.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section-wrap" style="padding-top:0;">
+  <p class="section-label reveal"><span data-en="Skills" data-fr="Compétences">Skills</span></p>
+  <h2 class="section-title reveal"><span data-en="Technical Skills" data-fr="Compétences Techniques">Technical Skills</span></h2>
+  <div class="skills-wrap">
+    <div class="skill-group reveal">
+      <h3 data-en="PROGRAMMING" data-fr="PROGRAMMATION">PROGRAMMING</h3>
+      <div class="skill-row"><span class="skill-name">Python</span><div class="skill-track"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+      <div class="skill-row"><span class="skill-name">HTML / CSS</span><div class="skill-track"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+      <div class="skill-row"><span class="skill-name">JavaScript</span><div class="skill-track"><div class="skill-fill" data-width="40"></div></div><span class="skill-pct">40%</span></div>
+      <div class="skill-row"><span class="skill-name">Django</span><div class="skill-track"><div class="skill-fill" data-width="40"></div></div><span class="skill-pct">40%</span></div>
+    </div>
+    <div class="skill-group reveal">
+      <h3 data-en="LANGUAGES" data-fr="LANGUES">LANGUAGES</h3>
+      <div class="lang-pills">
+        <div class="lang-pill">
+          <span class="lang-flag">🇫🇷</span>
+          <div class="lang-info"><h4>Français</h4><span data-en="Advanced · Language of education" data-fr="Avancé · Langue d'éducation">Advanced · Language of education</span></div>
+        </div>
+        <div class="lang-pill">
+          <span class="lang-flag">🇬🇧</span>
+          <div class="lang-info"><h4>English</h4><span data-en="Intermediate" data-fr="Intermédiaire">Intermediate</span></div>
         </div>
       </div>
-      <p>Première année de licence en Sciences Informatiques. Apprentissage des fondamentaux de la programmation, des algorithmes, des bases de données et du développement logiciel.</p>
     </div>
+  </div>
+</section>
 
-    <!-- BREVET BERGER ELECTRONIQUE -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">🏅</span>
-        <div>
-          <h3>Brevet de Mérite — Berger Electronique</h3>
-          <p class="edu-sub">Création de logiciels avec Python — <em>Janvier 2026</em></p>
-        </div>
+<!-- PROJECTS -->
+<section id="projects" class="section-wrap" style="padding-top:0;">
+  <p class="section-label reveal"><span data-en="Projects" data-fr="Projets">Projects</span></p>
+  <h2 class="section-title reveal"><span data-en="What I've Built" data-fr="Ce que j'ai construit">What I've Built</span></h2>
+
+  <div class="startup-banner reveal">
+    <img src="/img/BilaLinktrans.png" alt="BilaLink" class="startup-logo" />
+    <div class="startup-content">
+      <p class="role" data-en="FOUNDER & CEO · 2025–PRESENT" data-fr="FONDATEUR & CEO · 2025–PRÉSENT">FOUNDER & CEO · 2025–PRESENT</p>
+      <h2>Bila<span>Link</span></h2>
+      <p data-en="Agricultural B2B marketplace connecting producers directly with professional buyers in DR Congo — eliminating informal intermediaries. MVP operational. 40+ field interviews in Kinshasa & Mont Ngafula markets." data-fr="Marketplace B2B agricole connectant directement les producteurs avec les acheteurs professionnels en RDC. MVP opérationnel. 40+ entretiens terrain à Kinshasa & Mont Ngafula.">Agricultural B2B marketplace connecting producers directly with professional buyers in DR Congo — eliminating informal intermediaries. MVP operational. 40+ field interviews in Kinshasa & Mont Ngafula markets.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <span class="badge-trophy">
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M17 4H7L5 9c0 3.9 3.1 7 7 7s7-3.1 7-7L17 4z"/><path d="M5 9H3a2 2 0 000 4h2M19 9h2a2 2 0 010 4h-2"/></svg>
+          <span data-en="Semi-finalist · Startup World Cup RDC 2026 · Top 10" data-fr="Demi-finaliste · Startup World Cup RDC 2026 · Top 10">Semi-finalist · Startup World Cup RDC 2026 · Top 10</span>
+        </span>
+        <a href="bilalink.html" class="btn-primary" style="padding:8px 18px;font-size:13px;">
+          <span data-en="View project" data-fr="Voir le projet">View project</span>
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
       </div>
-      <p>Formation pratique en développement de logiciels avec Python. Démonstration de grandes compétences lors de cours pratiques.</p>
-      <p class="edu-ref">Réf : RCCM/25-A-02775 · NAT/01-F4300-N676865</p>
     </div>
+  </div>
 
-    <!-- BAC -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">📜</span>
-        <div>
-          <h3>Lycée Madame de Sévigné</h3>
-          <p class="edu-sub">Baccalauréat Littéraire — <em>Année scolaire 2024–2025</em></p>
-        </div>
+  <div class="projects-grid">
+
+    <a href="pharma.html" class="project-card reveal">
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0016.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 002 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg>
       </div>
-      <p>Obtenu avec une mention de <strong>78%</strong>. Études primaires, secondaires et humanitaires effectuées dans cet établissement.</p>
-    </div>
+      <h3>Pharma Manager</h3>
+      <p data-en="Pharmaceutical stock management system built with Django. Tracks inventory, alerts on low stock and generates reports for pharmacies." data-fr="Système de gestion de stocks pharmaceutiques développé avec Django. Suivi d'inventaire, alertes et rapports pour les pharmacies.">Pharmaceutical stock management system built with Django.</p>
+      <div class="project-tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">BMTech</span></div>
+      <span class="project-link">
+        <span data-en="View details" data-fr="Voir détails">View details</span>
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
 
-  </section>
-
-  <!-- ===================== -->
-  <!-- SECTION COMPETENCES   -->
-  <!-- ===================== -->
-  <section id="skills">
-    <h2>Compétences Techniques</h2>
-
-    <div class="card reveal">
-
-      <div class="skill-item">
-        <span class="skill-label">Python <span class="skill-tag">Tkinter · FastAPI</span></span>
-        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
-        <span class="skill-level">À l'aise</span>
+    <a href="bmtech.html" class="project-card reveal">
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
       </div>
+      <h3>BM Tech Africa</h3>
+      <p data-en="Digital solutions company for African businesses — web development, custom software, AI tools and digital transformation." data-fr="Entreprise de solutions numériques pour les entreprises africaines — développement web, logiciels sur mesure, IA et transformation digitale.">Digital solutions company for African businesses.</p>
+      <div class="project-tags"><span class="tag">Startup</span><span class="tag">Tech</span><span class="tag">Africa</span></div>
+      <span class="project-link">
+        <span data-en="View company" data-fr="Voir l'entreprise">View company</span>
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
 
-      <div class="skill-item">
-        <span class="skill-label">HTML / CSS</span>
-        <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
-        <span class="skill-level">À l'aise</span>
+    <a href="https://www.congotourism.tours" target="_blank" class="project-card reveal">
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.07 9.8a19.79 19.79 0 01-3.07-8.7A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.29 6.29l1.41-1.42a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
       </div>
+      <h3>Congo Tourism</h3>
+      <p data-en="Tourism reservation platform built for Congo Tourism agency — client project by BM Tech Africa." data-fr="Plateforme de réservation touristique réalisée pour l'agence Congo Tourism — projet client de BM Tech Africa.">Tourism reservation platform — client project by BM Tech Africa.</p>
+      <div class="project-tags"><span class="tag">Web</span><span class="tag">Client</span><span class="tag">BMTech</span></div>
+      <span class="project-link">
+        <span data-en="Visit site" data-fr="Visiter le site">Visit site</span>
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
 
-      <div class="skill-item">
-        <span class="skill-label">JavaScript</span>
-        <div class="skill-bar"><div class="skill-fill" style="width:40%"></div></div>
-        <span class="skill-level">En apprentissage</span>
+    <a href="bmtrade.html" class="project-card reveal">
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
       </div>
+      <h3>BM Trade</h3>
+      <p data-en="E-commerce platform making buying and selling simpler and accessible — currently in development." data-fr="Plateforme e-commerce rendant l'achat et la vente plus simples et accessibles — en cours de développement.">E-commerce platform — currently in development.</p>
+      <div class="project-tags"><span class="tag">E-commerce</span><span class="tag">In dev</span></div>
+      <span class="project-link">
+        <span data-en="Learn more" data-fr="En savoir plus">Learn more</span>
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
 
-      <div class="skill-item">
-        <span class="skill-label">Django <span class="skill-tag">Python</span></span>
-        <div class="skill-bar"><div class="skill-fill" style="width:40%"></div></div>
-        <span class="skill-level">En apprentissage</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-wrap" style="padding-top:0;">
+  <p class="section-label reveal"><span data-en="Contact" data-fr="Contact">Contact</span></p>
+  <h2 class="section-title reveal"><span data-en="Let's connect" data-fr="Prenons contact">Let's connect</span></h2>
+  <div class="contact-grid">
+
+    <a href="mailto:bubumbungu@gmail.com" class="contact-item reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
       </div>
+      <div class="contact-info"><h4>Email</h4><span>bubumbungu@gmail.com</span></div>
+    </a>
 
-    </div>
-
-    <!-- LANGUES -->
-    <h2 class="sub-title">Langues</h2>
-
-    <div class="card reveal">
-
-      <div class="skill-item">
-        <span class="skill-label">🇫🇷 Français</span>
-        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-        <span class="skill-level">Avancé · Langue d'éducation</span>
+    <a href="https://wa.me/243843288129" target="_blank" class="contact-item reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="var(--blue)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       </div>
+      <div class="contact-info"><h4>WhatsApp</h4><span>+243 843 288 129</span></div>
+    </a>
 
-      <div class="skill-item">
-        <span class="skill-label">🇬🇧 Anglais</span>
-        <div class="skill-bar"><div class="skill-fill" style="width:55%"></div></div>
-        <span class="skill-level">Intermédiaire</span>
+    <a href="https://www.linkedin.com/in/gédéon-mbungu-1376aa3b9" target="_blank" class="contact-item reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
       </div>
+      <div class="contact-info"><h4>LinkedIn</h4><span>Gédéon Mbungu</span></div>
+    </a>
 
-    </div>
-
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <h2>Projets BM Tech</h2>
-    <div class="grid">
-      <div class="card reveal">Pharma Manager — Gestion de stocks pharmaceutiques</div>
-      <div class="card reveal">App gestion scolaire</div>
-      <div class="card reveal">Chatbot IA</div>
-    </div>
-  </section>
-
-  <!-- ===================== -->
-  <!-- SECTION BUSINESS      -->
-  <!-- ===================== -->
-  <section id="business">
-    <h2>Business & Startups</h2>
-
-    <!-- BMTech -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">🚀</span>
-        <div>
-          <h3>BMTech</h3>
-          <p class="edu-sub">Fondateur & Développeur — <em>Opérationnel en ligne</em></p>
-        </div>
+    <a href="https://www.instagram.com/mbungu_gededon/" target="_blank" class="contact-item reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="var(--blue)" stroke="none"/></svg>
       </div>
-      <p>BMTech est une entreprise de solutions numériques dédiée aux petites et moyennes entreprises (PME). Notre mission : moderniser leurs méthodes de travail grâce à des logiciels sur mesure, accessibles et efficaces.</p>
-      <br>
-      <p><strong>Services proposés :</strong> Création de logiciels · Développement web · Outils de gestion d'entreprise</p>
-    </div>
+      <div class="contact-info"><h4>Instagram</h4><span>@mbungu_gededon</span></div>
+    </a>
 
-    <!-- Pharma Manager -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">💊</span>
-        <div>
-          <h3>Pharma Manager</h3>
-          <p class="edu-sub">Produit phare de BMTech — Développé avec Django</p>
-        </div>
+    <a href="https://github.com/mbungugedeon-svg" target="_blank" class="contact-item reveal">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
       </div>
-      <p>Pharma Manager est un logiciel de gestion de stocks pharmaceutiques développé avec le framework Django (Python). Il permet aux pharmacies et structures de santé de gérer leurs stocks de manière simple, rapide et fiable.</p>
-      <br>
-      <p><strong>Technologies :</strong> Python · Django · Base de données · Interface web</p>
-      <br>
-      <a href="pharma.html" class="card-link">Voir Pharma Manager →</a>
-    </div>
+      <div class="contact-info"><h4>GitHub</h4><span>mbungugedeon-svg</span></div>
+    </a>
 
-    <!-- BM Trade -->
-    <div class="card reveal">
-      <div class="edu-header">
-        <span class="edu-icon">🛒</span>
-        <div>
-          <h3>BM Trade</h3>
-          <p class="edu-sub">Plateforme de commerce digital</p>
-        </div>
-      </div>
-      <p>Plateforme e-commerce pensée pour faciliter les échanges commerciaux en ligne.</p>
-      <br>
-      <a href="bmtrade.html" class="card-link">Voir BM Trade →</a>
-    </div>
+  </div>
+</section>
 
-  </section>
+<!-- FOOTER -->
+<footer>
+  <span>© 2026 Bubu Mbungu Gédéon · <a href="bmtech.html">BM Tech Africa</a></span>
+  <span data-en="Built with passion from Kinshasa 🇨🇩" data-fr="Construit avec passion depuis Kinshasa 🇨🇩">Built with passion from Kinshasa 🇨🇩</span>
+</footer>
 
-  <!-- BLOG -->
-  <section id="blog">
-    <h2>Blog</h2>
+<script>
+  // Lang toggle
+  function setLang(lang) {
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+    document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+    document.getElementById('btnFR').classList.toggle('active', lang === 'fr');
+  }
 
-    <div class="card reveal blog-post">
-      <h3>Construire un business tech en Afrique</h3>
-      <p>Réflexions sur l'entrepreneuriat et la technologie.</p>
-    </div>
+  // Burger menu
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
 
-    <div class="card reveal blog-post">
-      <h3>Mon parcours en informatique</h3>
-      <p>Études, projets et vision future.</p>
-    </div>
-  </section>
+  // Reveal on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <h2>Contact</h2>
+  // Skill bars
+  const skillObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+          const w = bar.getAttribute('data-width');
+          bar.style.width = '0%';
+          setTimeout(() => { bar.style.width = w + '%'; }, 200);
+        });
+        skillObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  const skillsSection = document.querySelector('#skills');
+  if (skillsSection) skillObserver.observe(skillsSection);
 
-    <div class="card reveal">
-      <p>📧 Email : bmtech@cd.com</p>
-      <p>📱 WhatsApp : +243 999 911 442</p>
-    </div>
-  </section>
-
-</div>
-
-<script src="script.js"></script>
+  // Active nav link
+  window.addEventListener('scroll', () => {
+    let current = '';
+    document.querySelectorAll('section').forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+</script>
 </body>
 </html>
